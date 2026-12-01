@@ -5,7 +5,7 @@
 }
 
 body {
-    background: #0a140f;
+    background: #0B1A12;
 }
 
 .logo {
@@ -38,9 +38,10 @@ body {
     width: 20%;
     height: auto;
     padding: 10px;
-    background-color: #77a58e;
+    background-color: #82c916;
     border-radius: 10px;
-    border: 1px solid wheat;
+    border: 2px solid  #1e422e;
+    border-top: 7px solid  #588f06;
 }
 
 .input-con {
