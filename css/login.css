@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0a140f;
+}
+
+.logo {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.logo img {
+    width: 100px;
+    margin-top: 10px;
+}
+
+.logo h2 {
+    font-family: "Archivo Narrow", sans-serif;
+    color: honeydew;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5%;
+}
+
+.login-box {
+    width: 20%;
+    height: auto;
+    padding: 10px;
+    background-color: #77a58e;
+    border-radius: 10px;
+    border: 1px solid wheat;
+}
+
+.input-con {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.input-con input {
+    width: 200px;
+    height: 50px;
+    color: black;
+    font-size: medium;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #333;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.input-con input::placeholder{
+    color: #0a140f;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.login-btn{
+  background: #fbca1f;
+  font-family: monospace;
+  padding: 0.3em 1.3em;
+  font-weight: bold;
+  font-size: 18px;
+  border: 3px solid black;
+  border-radius: 0.4em;
+  box-shadow: 0.1em 0.1em;
+  cursor: pointer;
+}
+.login-btn:hover {
+  transform: translate(-0.05em, -0.05em);
+  box-shadow: 0.15em 0.15em;
+}
+.signin-text{
+    text-align: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   font-size: small;
+}
+
+@media (max-width: 767px) {
+  .login-box {
+    width: 80%;
+    height: auto;
+  }
+}
