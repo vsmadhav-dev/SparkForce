@@ -4,23 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../css/fixerHome.css">
-    <link rel="icon" href="Assests/SparkForce (1).png" type="image/png">
+    <link rel="icon" href="../Assests/SparkForce (1).png" type="image/png">
     <title>SparkForce Job Seeker | Fixer</title>
 </head>
 <body>
-    <header>
-        <h1 class="h1">
-            Job Seeker | Fixer
-        </h1>
+    <header class="top-bar">
+        <a href="../index.html" class="brand-link">
+            <img src="../Assests/SparkForce (1).png" alt="SparkForce logo" class="brand-logo">
+            <span>SparkForce</span>
+        </a>
+        <h1 class="page-title">Job Seeker | Fixer</h1>
     </header>
-    <main class="main">
-        <h2 class="h2">Available Job Postings in your area</h2>
-        <label for="search">Or Search by your choice of area </label>
-        <div class="search-bar">
-  <input type="search" id="search-input" placeholder="Search..." aria-label="Search">
-  <button type="button" id="search-btn">Search</button>
-</div>
-<ul id="results"></ul>
+
+    <main class="fixer-board">
+        <section class="board-controls">
+            <h2 class="section-heading">Available Job Postings in Your Area</h2>
+            <label for="search-input" class="search-label">Or search by your choice of area</label>
+            <div class="search-bar">
+                <input type="search" id="search-input" placeholder="Enter area, city, or PIN..." aria-label="Search by area">
+                <button type="button" id="search-btn">Search</button>
+            </div>
+        </section>
+
+        <section class="listings-panel">
+            <ul id="results" class="job-list"></ul>
+        </section>
     </main>
-    </body>
-    </html>
+</body>
+</html>

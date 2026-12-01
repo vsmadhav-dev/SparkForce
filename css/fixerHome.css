@@ -27,33 +27,148 @@ body {
     background-color: var(--ground);
     color: var(--mint);
     line-height: 1.65;
+    min-height: 100vh;
 }
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 6%;
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--edge);
+}
+
+.brand-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    text-decoration: none;
+    color: var(--mint);
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.brand-logo {
+    width: 32px;
+    height: auto;
+}
+
+.page-title {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.35rem, 3vw, 1.85rem);
+    font-weight: 700;
+    color: var(--mint);
+}
+
+.fixer-board {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.board-controls {
+    background-color: var(--surface);
+    border: 1px solid var(--edge);
+    border-radius: 10px;
+    padding: 1.75rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.65rem;
+}
+
+.section-heading {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.45rem, 3.5vw, 2rem);
+    color: var(--mint);
+}
+
+.search-label {
+    font-size: 1rem;
+    color: var(--sage);
+    font-weight: 500;
+}
+
 .search-bar {
-  display: flex;
-  gap: 8px;
-  max-width: 420px;
+    display: flex;
+    gap: 0.6rem;
+    width: 100%;
+    max-width: 480px;
+    margin-top: 0.35rem;
 }
 
 .search-bar input {
-  flex: 1;
-  padding: 10px 12px;
-  border: 1px solid #2b4c3b;
-  border-radius: 6px;
-  background: #0d1f16;
-  color: #e6f4ea;
-  font-size: 16px;
+    flex: 1;
+    padding: 0.75rem 0.95rem;
+    border: 1px solid var(--edge);
+    border-radius: 6px;
+    background-color: var(--field);
+    color: var(--mint);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+}
+
+.search-bar input::placeholder {
+    color: rgba(167, 243, 196, 0.45);
+}
+
+.search-bar input:focus {
+    outline: none;
+    border-color: var(--emerald);
 }
 
 .search-bar button {
-  padding: 10px 16px;
-  border: none;
-  border-radius: 6px;
-  background: #2e8b57;
-  color: #fff;
-  font-size: 16px;
-  cursor: pointer;
+    padding: 0.75rem 1.25rem;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--emerald);
+    color: var(--ground);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
 }
 
 .search-bar button:hover {
-  background: #246f45;
+    background-color: var(--emerald-press);
+    color: var(--mint);
+}
+
+.listings-panel {
+    width: 100%;
+}
+
+.job-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 1.1rem;
+}
+
+.job-list li {
+    background-color: var(--surface);
+    border: 1px solid var(--edge);
+    border-left: 3px solid var(--lime-accent);
+    border-radius: 8px;
+    padding: 1.1rem 1.2rem;
+    color: var(--mint);
+    text-align: left;
+}
+
+@media (max-width: 600px) {
+    .top-bar {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+
+    .search-bar {
+        flex-direction: column;
+    }
 }
