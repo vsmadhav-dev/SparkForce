@@ -8,69 +8,69 @@
     <title>SparkForce Registration</title>
 </head>
 <body>
-    <header class="page-header">
-        <a href="index.html" class="brand-link">
-            <img src="../Assests/SparkForce (1).png" alt="SparkForce logo" class="header-logo">
+    <header class="reg-top">
+        <a href="../index.html" class="back-home">
+            <img src="../Assests/SparkForce (1).png" alt="SparkForce logo" class="reg-mark">
             <span>SparkForce</span>
         </a>
-        <h1 class="h1-heading">Registration</h1>
-        <p class="subtitle">Select your role to fill out your details.</p>
+        <h1>Registration</h1>
+        <p class="reg-hint">Choose a role to complete your details.</p>
     </header>
 
-    <main class="main">
-        <form class="registration-form">
-            <div class="category-selector">
-                <label for="category">Choose your category</label>
+    <main class="reg-main">
+        <form class="signup-sheet">
+            <div class="role-pick">
+                <label for="category">Account Type</label>
                 <select class="category" id="category" name="category">
                     <option value="job-poster">Job Poster</option>
                     <option value="job-seeker">Job Seeker (Fixer)</option>
                 </select>
             </div>
 
-            <div class="poster-fields ">
-                <h2 class="section-title poster-title">Job Poster Details</h2>
+            <div class="poster-fields">
+                <h2 class="role-heading poster-heading">Job Poster Details</h2>
 
-                <div class="form-group">
+                <div class="field">
                     <label for="poster-name">Full Name</label>
                     <input type="text" id="poster-name" name="poster_name" required placeholder="e.g. Sam Drowney">
                 </div>
 
-                <div class="two-col-grid">
-                    <div class="form-group">
+                <div class="pair-row">
+                    <div class="field">
                         <label for="poster-phone">Phone Number (with country code)</label>
                         <input type="tel" id="poster-phone" name="poster_phone" placeholder="e.g. +91 99330 XXXXX" required>
                     </div>
 
-                    <div class="form-group">
+                    <div class="field">
                         <label for="poster-email">Email Address</label>
                         <input type="email" id="poster-email" name="poster_email" placeholder="e.g. example@email.com" required>
                     </div>
                 </div>
 
-                <div class="location-grid">
-                    <div class="form-group">
+                <div class="place-row">
+                    <div class="field">
                         <label for="poster-area">Area / Locality</label>
                         <input type="text" id="poster-area" name="poster_area" placeholder="e.g. 3rd Cross Road" required>
                     </div>
 
-                    <div class="form-group">
+                    <div class="field">
                         <label for="poster-city">City</label>
                         <input type="text" id="poster-city" name="poster_city" placeholder="e.g. Mumbai" required>
                     </div>
 
-                    <div class="form-group">
+                    <div class="field">
                         <label for="poster-pincode">PIN Code</label>
-                        <input type="text" id="poster-pincode" name="poster_pincode" placeholder="e.g. 400001"  required>
+                        <input type="text" id="poster-pincode" name="poster_pincode" placeholder="e.g. 400001" required>
                     </div>
                 </div>
 
-                <div class="two-col-grid">
-                    <div class="form-group">
+                <div class="pair-row">
+                    <div class="field">
                         <label for="poster-password">Password</label>
                         <input type="password" id="poster-password" name="poster_password" placeholder="Min. 8 characters" required>
                     </div>
 
-                    <div class="form-group">
+                    <div class="field">
                         <label for="poster-confirm-password">Confirm Password</label>
                         <input type="password" id="poster-confirm-password" name="poster_confirm_password" placeholder="Re-enter password" required>
                     </div>
@@ -78,30 +78,30 @@
             </div>
 
             <div class="fixer-fields hide">
-                <h2 class="section-title fixer-title">Job Seeker (Fixer) Details</h2>
+                <h2 class="role-heading fixer-heading">Fixer Details</h2>
 
-                <div class="form-group">
+                <div class="field">
                     <label for="fixer-name">Full Name</label>
                     <input type="text" id="fixer-name" name="fixer_name" placeholder="e.g. Ravi Kumar" required>
                 </div>
 
-                <div class="two-col-grid">
-                    <div class="form-group">
+                <div class="pair-row">
+                    <div class="field">
                         <label for="fixer-phone">Phone Number (with country code)</label>
                         <input type="tel" id="fixer-phone" name="fixer_phone" placeholder="e.g. +91 99330 XXXXX" required>
                     </div>
 
-                    <div class="form-group">
+                    <div class="field">
                         <label for="fixer-email">Email Address</label>
                         <input type="email" id="fixer-email" name="fixer_email" placeholder="e.g. fixer@email.com" required>
                     </div>
                 </div>
 
-                <div class="two-col-grid">
-                    <div class="form-group">
-                        <label for="fixer-trade">Primary Trade / Skill</label>
+                <div class="pair-row">
+                    <div class="field">
+                        <label for="fixer-trade">Primary Trade</label>
                         <select id="fixer-trade" name="fixer_trade">
-                            <option value="">Select your trade</option>
+                            <option value="">Select trade</option>
                             <option value="electrician">Electrician</option>
                             <option value="plumber">Plumber</option>
                             <option value="carpenter">Carpenter</option>
@@ -111,51 +111,50 @@
                         </select>
                     </div>
 
-                    <div class="form-group">
+                    <div class="field">
                         <label for="fixer-experience">Experience (Years)</label>
                         <input type="number" id="fixer-experience" name="fixer_experience" min="0" max="60" placeholder="e.g. 3" required>
                     </div>
                 </div>
 
-                <div class="form-group">
-                    <label for="fixer-worker-id">Worker / Government ID Number(optional)</label>
-                    <input type="text" id="fixer-worker-id" name="fixer_worker_id" placeholder="e.g. FIX-1024 or Aadhaar / Voter ID">
+                <div class="field">
+                    <label for="fixer-worker-id">Worker / ID Number (optional)</label>
+                    <input type="text" id="fixer-worker-id" name="fixer_worker_id" placeholder="e.g. FIX-1024 or ID number">
                 </div>
 
-                <div class="location-grid">
-                    <div class="form-group">
+                <div class="place-row">
+                    <div class="field">
                         <label for="fixer-area">Work Area / Locality</label>
                         <input type="text" id="fixer-area" name="fixer_area" placeholder="e.g. 3rd Cross Road" required>
                     </div>
 
-                    <div class="form-group">
+                    <div class="field">
                         <label for="fixer-city">City</label>
                         <input type="text" id="fixer-city" name="fixer_city" placeholder="e.g. Mumbai" required>
                     </div>
 
-                    <div class="form-group">
+                    <div class="field">
                         <label for="fixer-pincode">PIN Code</label>
                         <input type="text" id="fixer-pincode" name="fixer_pincode" placeholder="e.g. 400001" required>
                     </div>
                 </div>
 
-                <div class="two-col-grid">
-                    <div class="form-group">
+                <div class="pair-row">
+                    <div class="field">
                         <label for="fixer-password">Password</label>
                         <input type="password" id="fixer-password" name="fixer_password" placeholder="Min. 8 characters" required>
                     </div>
 
-                    <div class="form-group">
+                    <div class="field">
                         <label for="fixer-confirm-password">Confirm Password</label>
                         <input type="password" id="fixer-confirm-password" name="fixer_confirm_password" placeholder="Re-enter password" required>
                     </div>
                 </div>
             </div>
 
-            <button type="submit" class="submit-btn">Register</button>
+            <button type="submit" class="send-btn">Register</button>
         </form>
     </main>
-<script src="../scripts/form.js"></script>
+    <script src="../scripts/form.js"></script>
 </body>
-
 </html>
