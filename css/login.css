@@ -1,3 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap');
+
+:root {
+    --ground: #1A2411;
+    --surface: #606C38;
+    --field: #283618;
+    --cream: #FEFAE0;
+    --earth-tan: #DDA15E;
+    --terracotta: #BC6C25;
+    --terracotta-press: #9C571B;
+    --edge: #3D4A22;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -5,93 +18,142 @@
 }
 
 body {
-    background: #0B1A12;
-}
-
-.logo {
-    width: 100%;
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--ground);
+    color: var(--cream);
+    min-height: 100vh;
+    padding: 2.5rem 1.25rem 3.5rem;
+    line-height: 1.5;
     display: flex;
-    align-items: center;
-    justify-content: center;
     flex-direction: column;
-}
-
-.logo img {
-    width: 100px;
-    margin-top: 10px;
-}
-
-.logo h2 {
-    font-family: "Archivo Narrow", sans-serif;
-    color: honeydew;
-}
-
-.container {
-    width: 100%;
-    display: flex;
-    align-items: center;
     justify-content: center;
-    margin-top: 5%;
+}
+
+.login-head {
+    max-width: 440px;
+    width: 100%;
+    margin: 0 auto 1.75rem;
+    text-align: center;
+}
+
+.brand-return {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    text-decoration: none;
+    color: var(--cream);
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 0.85rem;
+}
+
+.brand-mark {
+    width: 34px;
+    height: auto;
+}
+
+.login-head h1 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(2rem, 4.5vw, 2.5rem);
+    line-height: 1.1;
+    margin-bottom: 0.3rem;
+}
+
+.login-sub {
+    color: var(--earth-tan);
+    font-size: 0.95rem;
+}
+
+.login-wrap {
+    display: flex;
+    justify-content: center;
+    width: 100%;
 }
 
 .login-box {
-    width: 20%;
-    height: auto;
-    padding: 10px;
-    background-color: #82c916;
-    border-radius: 10px;
-    border: 2px solid  #1e422e;
-    border-top: 7px solid  #588f06;
-}
-
-.input-con {
     width: 100%;
-    padding: 20px;
+    max-width: 440px;
+    background-color: var(--surface);
+    border: 1px solid var(--edge);
+    border-top: 4px solid var(--earth-tan);
+    border-radius: 10px;
+    padding: 2rem 1.85rem;
     display: flex;
-    align-items: center;
-    justify-content: center;
     flex-direction: column;
+    gap: 1.25rem;
 }
 
-.input-con input {
-    width: 200px;
-    height: 50px;
-    color: black;
-    font-size: medium;
-    background: transparent;
-    border: none;
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--cream);
+}
+
+input {
+    width: 100%;
+    padding: 0.78rem 0.92rem;
+    border-radius: 6px;
+    border: 1px solid var(--edge);
+    background-color: var(--field);
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+}
+
+input::placeholder {
+    color: rgba(254, 250, 224, 0.5);
+}
+
+input:focus {
     outline: none;
-    border-bottom: 2px solid #333;
-    font-family:Arial, Helvetica, sans-serif;
-}
-.input-con input::placeholder{
-    color: #0a140f;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
-}
-.login-btn{
-  background: #fbca1f;
-  font-family: monospace;
-  padding: 0.3em 1.3em;
-  font-weight: bold;
-  font-size: 18px;
-  border: 3px solid black;
-  border-radius: 0.4em;
-  box-shadow: 0.1em 0.1em;
-  cursor: pointer;
-}
-.login-btn:hover {
-  transform: translate(-0.05em, -0.05em);
-  box-shadow: 0.15em 0.15em;
-}
-.signin-text{
-    text-align: center;
-    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-   font-size: small;
+    border-color: var(--earth-tan);
 }
 
-@media (max-width: 767px) {
-  .login-box {
-    width: 80%;
-    height: auto;
-  }
+.login-btn {
+    margin-top: 0.25rem;
+    width: 100%;
+    padding: 0.85rem 1.4rem;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--terracotta);
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background-color: var(--terracotta-press);
+}
+
+.signin-text {
+    text-align: center;
+    font-size: 0.9rem;
+    color: rgba(254, 250, 224, 0.88);
+    padding-top: 0.35rem;
+    border-top: 1px solid var(--edge);
+}
+
+.signin-text a {
+    color: var(--earth-tan);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.signin-text a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .login-box {
+        padding: 1.5rem 1.25rem;
+    }
 }
