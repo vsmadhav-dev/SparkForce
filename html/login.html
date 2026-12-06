@@ -5,29 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" href="../Assests/SparkForcenNobg.png" type="image/x-icon">
     <link rel="stylesheet" href="../css/login.css">
-    <title>Log in to your sparkforce account .</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+    <title>Log in to your SparkForce account</title>
 </head>
 <body>
-    <div class="logo">
-        <img src="../Assests/SparkForcenNobg.png" alt="sparkforce">
-        <h2>SparkForce</h2>
-    </div>
-    <div class="container">
-       <div class="login-box">
-        <h2 style="text-align: center; padding: 10px; font-family: 'Courier New', Courier, monospace;"><u>Log In</u></h2>
-        <div class="input-con">
-            <input type="email" class="email" placeholder="Enter your email">
-            <br>
-            <input type="password" class="password" placeholder="Your password">
-            <br>
-             <button class="login-btn">LOG IN</button>
-        </div>
-         <p class="signin-text">New to <span style="color: #0a140f;"><b>SparkForce</b></span> <a href="../html/registrationForm.html">sign in here</a>!</p>
-       </div>
-     
-    </div>
+    <header class="login-head">
+        <a href="../index.html" class="brand-return">
+            <img src="../Assests/SparkForcenNobg.png" alt="SparkForce" class="brand-mark">
+            <span>SparkForce</span>
+        </a>
+        <h1>Log In</h1>
+        <p class="login-sub">Sign in to manage jobs or find local work.</p>
+    </header>
+
+    <main class="login-wrap">
+        <form class="login-box">
+            <div class="field">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" class="email" placeholder="e.g. example@email.com" required>
+            </div>
+
+            <div class="field">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" class="password" placeholder="Enter your password" required>
+            </div>
+
+            <button type="submit" class="login-btn">Log In</button>
+
+            <p class="signin-text">New to <strong>SparkForce</strong>? <a href="../html/registrationForm.html">Register here</a></p>
+        </form>
+    </main>
 </body>
 </html>
