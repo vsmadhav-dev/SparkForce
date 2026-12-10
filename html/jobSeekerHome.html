@@ -13,7 +13,10 @@
             <img src="../Assests/SparkForce (1).png" alt="SparkForce logo" class="brand-logo">
             <span>SparkForce</span>
         </a>
-        <h1 class="page-title">Job Seeker | Fixer</h1>
+        <div class="nav-right">
+            <a href="jobseekerProfile.html" class="profile-link">My Profile</a>
+            <h1 class="page-title">Job Seeker | Fixer</h1>
+        </div>
     </header>
 
     <main class="fixer-board">
@@ -30,5 +33,48 @@
             <ul id="results" class="job-list"></ul>
         </section>
     </main>
+
+    <div class="job-modal-backdrop hide" id="job-modal">
+        <article class="job-detail-card" role="dialog" aria-modal="true" aria-labelledby="modal-job-title">
+            <div class="modal-head">
+                <div>
+                    <span class="trade-pill" id="modal-job-trade">Electrician</span>
+                    <h2 id="modal-job-title">Main Breaker Panel Rewiring</h2>
+                </div>
+                <button type="button" class="close-modal-btn" id="close-modal" aria-label="Close job details">&times;</button>
+            </div>
+
+            <p class="modal-scope" id="modal-job-scope"></p>
+
+            <dl class="modal-specs">
+                <div class="spec-item">
+                    <dt>Location</dt>
+                    <dd id="modal-job-location"></dd>
+                </div>
+                <div class="spec-item">
+                    <dt>Budget</dt>
+                    <dd id="modal-job-budget"></dd>
+                </div>
+                <div class="spec-item">
+                    <dt>Deadline</dt>
+                    <dd id="modal-job-deadline"></dd>
+                </div>
+                <div class="spec-item">
+                    <dt>Posted By</dt>
+                    <dd id="modal-job-poster"></dd>
+                </div>
+            </dl>
+
+            <div class="contact-strip">
+                <div>
+                    <span class="contact-label">Poster Contact Number</span>
+                    <strong class="contact-number" id="modal-job-phone"></strong>
+                </div>
+                <a href="#" class="call-btn" id="modal-call-link">Call Poster</a>
+            </div>
+        </article>
+    </div>
+
+    <script src="../scripts/fixerHome.js"></script>
 </body>
 </html>
