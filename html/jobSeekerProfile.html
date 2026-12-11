@@ -1,0 +1,95 @@
+<!Doctype html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="'viewport" content="width=device-width , initial-sacle=1.0">
+     <link rel="stylesheet" href="../css/jobSeekerProfile.css">
+     <link rel ="icon" href="../Assests/SparkForce (1).png">
+     <title>Fixer Profile | SparkForce</title>
+</head>
+<body>
+    <header class="profile-nav">
+        <a href="../index.html" class="brand-link">
+            <img src="../Assests/SparkForce (1).png" alt="SparkForce logo" class="nav-mark">
+            <span>SparkForce</span>
+        </a>
+        <div class="nav-actions">
+            <a href="fixerHome.html" class="board-link">Job Board</a>
+            <a href="login.html" class="logout-btn">Log Out</a>
+        </div>
+
+    </header>
+    <main class="profile-stage">
+      <section class="identity-banner">
+        <div class="identity-info">
+            <span class="role-badge">Verified Fixer</span>
+           <h1 class="fixer-name" id="profile-name"></h1>
+           <p class="fixer-trade" id="profile-trade"></p>
+           <p class="fixer-id">Worker ID: <strong id="profile-worker-id"></strong></p>
+        </div>
+        <div class="availablity=box">
+            <span class="status-dot"></span>
+            <span>Available for Work</span>
+        </div>
+      </section>  
+      <section class="stat-strip">
+        <div class="stat-tile">
+            <span class="stat-num" id="active-area"></span>
+            <span class="stat-label">Primary City</span>
+        </div>
+        <div class="stat-tile">
+          <span class="stat-num" id="pin-code"></span>
+          <span class="stat-label">Pin Code</span>
+        </div>
+      </section>
+      <div class="profile-grid">
+        <section class="detail-card">
+            <div class="card-head">
+                <h2>Contact &amp; Location</h2>
+            </div>
+            <dl class="info-list">
+                <div class="info-row">
+                    <dt>Phone Number</dt>
+                   <dd id="profile-phone"></dd>
+                </div>
+                <div class="info=row">
+                    <dt>Email: </dt>
+                    <dd id="profile-email"></dd>
+                </div>
+                <div class="info-row">
+                    <dt>City &amp; PinCode</dt>
+                </div>
+            </dl>
+        </section>
+        <section class="detail-card">
+            <div class="card-head">
+                <h2>Update Profile</h2>
+            </div>
+            <form class="edit-form" id="profile-edit-form">
+                <div class="field">
+                    <label for="edit-trade">Primary Occupation</label>
+                    <select id="edit-trade" name="trade">
+                        <option value="electrician">Electricity</option>
+                         <option value="plumber">Plumber</option>
+                         <option value="carpenter">Carpenter</option>
+                         <option value="lumberjack">LumberJack</option>
+                          <option value="painter">Painter</option>
+                          <option value="general">General Fixer</option>
+                        </select>
+                </div>
+                <div class="two-col">
+                    <div class="field">
+                        <label for="edit-exp">Experience (Years)</label>
+                        <input type="number" id="edit-exp" name="experience" min="0" max="60">
+                    </div>
+                    <div class="field">
+                        <label for="edit-phone">Phone Number</label>
+                        <input type="tel" id="edit-phone" name='phone'>
+                    </div>
+                </div>
+            </form>
+        </section>
+        </div>
+    </main>
+</body>
+</html>
