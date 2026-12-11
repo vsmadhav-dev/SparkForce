@@ -166,7 +166,21 @@ select:focus {
 .fixer-fields select {
     background-color: var(--ground);
 }
+.login-prompt{
+    text-align: center;
+    font-size: 0.9rem;
+    color:  rgba(254 , 250 , 224 , 0.8);
 
+}
+.login-prompt a{
+    color: var(--earth-tan);
+    font-weight: 600;
+    text-decoration: none;
+
+}
+.login-prompt a:hover{
+    text-decoration: underline;
+}
 .fixer-fields input:focus,
 .fixer-fields select:focus {
     border-color: var(--terracotta);
@@ -221,3 +235,4 @@ select:focus {
         grid-template-columns: 1fr;
     }
 }
+
