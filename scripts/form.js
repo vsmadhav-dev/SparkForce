@@ -1,14 +1,24 @@
 let selectElement = document.querySelector('.category');
-let poster =document.querySelector('.poster-fields');
-let fixer = document.querySelector('.fixer-fields');
-let form = document.querySelector('.registration-form');
-let posterName = document.querySelector('#poster-name');
-let posterEmail = document.querySelector('#poster-email');
-let posterPhone = document.querySelector('#poster-phone')
-let posterArea = document.querySelector('#poster-area');
-let posterCity = document.querySelector('#poster-city');
-let posterPincode = document.querySelector('#poster-pincode');
-let posterPassword = document.querySelector('#poster-password')
+let poster =document.querySelector('.poster-fields').value.trim();
+let fixer = document.querySelector('.fixer-fields').value.trim();
+let form = document.querySelector('.registration-form').value.trim();
+let posterName = document.querySelector('#poster-name').value.trim();
+let posterEmail = document.querySelector('#poster-email').value.trim();
+let posterPhone = document.querySelector('#poster-phone').value.trim();
+let posterArea = document.querySelector('#poster-area').value.trim();
+let posterCity = document.querySelector('#poster-city').value.trim();
+let posterPincode = document.querySelector('#poster-pincode').value.trim();
+let posterPassword = document.querySelector('#poster-password').value.trim();
+let  posterConfirmPassWord = document.querySelector("#poster-confirm-password").value.trim();
+let fixerName = document.querySelector("#fixer-name").value.trim();
+let fixerEmail = document.querySelector('#fixer-email').value.trim();
+let fixerPhone = document.querySelector('#fixer-phone').value.trim();
+let fixerArea = document.querySelector('#fixer-area').value.trim();
+let fixerCity = document.querySelector('#fixer-city').value.trim();
+let fixerPincode = document.querySelector('#fixer-pincode').value.trim();
+let fixerPassword = document.querySelector('#fixer-password');
+let fixerConfirmPassword = document.querySelector('#fixer-confirm-password').value.trim();
+
 
 selectElement.addEventListener('change' , ()=>{
     if(selectElement.value == 'job-poster'){
