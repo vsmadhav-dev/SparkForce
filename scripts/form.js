@@ -34,9 +34,14 @@ selectElement.addEventListener('change' , ()=>{
     }
 })
 
-
+function validateForm(){
+if(!posterName || !posterEmail || !posterPhone || !posterPincode || !posterArea || !posterPassword || !posterCity){
+    
+}
+}
 
 form.addEventListener('submit' , (e)=>{
 e.preventDefault();
+validateForm();
 console.log("Form Submit button clicked!");
 })
