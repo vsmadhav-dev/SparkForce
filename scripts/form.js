@@ -18,7 +18,7 @@ let fixerCity = document.querySelector('#fixer-city').value.trim();
 let fixerPincode = document.querySelector('#fixer-pincode').value.trim();
 let fixerPassword = document.querySelector('#fixer-password');
 let fixerConfirmPassword = document.querySelector('#fixer-confirm-password').value.trim();
-
+let alertMessage = document.querySelector('.alert-message');
 
 selectElement.addEventListener('change' , ()=>{
     if(selectElement.value == 'job-poster'){
@@ -35,8 +35,11 @@ selectElement.addEventListener('change' , ()=>{
 })
 
 function validateForm(){
-if(!posterName || !posterEmail || !posterPhone || !posterPincode || !posterArea || !posterPassword || !posterCity){
-    
+if(selectElement.value == "job-poster" && !posterName || !posterEmail || !posterPhone || !posterPincode || !posterArea || !posterPassword || !posterCity){
+    alertMessage.textContent = "Please fill all the required details";
+}
+if(selectElement.value == 'job-seeker' && !fixerName || !fixerEmail || !fixerPhone || !fixerPincode || !fixerArea || !fixerPassword || !fixerCity){
+    alertMessage.textContent = "Please fill all the required details";
 }
 }
 
